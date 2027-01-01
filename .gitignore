@@ -1,0 +1,13 @@
+/target
+*.log
+dist/*.exe
+!dist/DenizliGaraj-USB.exe
+!dist/DenizliGaraj-USB-GUI.exe
+!dist/DenizliGaraj-USB-1.3.0.exe
+gui/build/
+gui/dist/
+__pycache__/
+*.pyc
+driver/build/
+ung_vs_bizim.png
+driver/vc140.pdb

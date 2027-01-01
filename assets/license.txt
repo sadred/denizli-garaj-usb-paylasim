@@ -1,0 +1,9 @@
+MIT Lisansı
+
+Telif Hakkı (c) 2026 sadred
+
+Bu yazılımın ve ilişkili belge dosyalarının ("Yazılım") bir kopyasını elde eden herkese, Yazılım üzerinde herhangi bir kısıtlama olmaksızın, kullanma, kopyalama, değiştirme, birleştirme, yayımlama, dağıtma, alt lisanslama ve/veya satma hakkı ve Yazılım'ın kendilerine sağlandığı kişilerin de bunu yapmasına izin verme hakkı, aşağıdaki koşullara tabi olarak ücretsiz olarak verilir:
+
+Yukarıdaki telif hakkı bildirimi ve bu izin bildirimi, Yazılım'ın tüm kopyalarına veya önemli bölümlerine dahil edilmelidir.
+
+YAZILIM, AÇIK VEYA KAPALI TÜM GARANTİLER OLMAKSIZIN "OLDUĞU GİBİ" SAĞLANIR; TİCARETE ELVERİŞLİLİK, BELİRLİ BİR AMACA UYGUNLUK VE İHLAL ETMEME GARANTİLERİ DAHİL ANCAK BUNLARLA SINIRLI OLMAMAK ÜZERE. HİÇBİR DURUMDA YAZARLAR VEYA TELİF HAKKI SAHİPLERİ, YAZILIM'DAN VEYA YAZILIM'IN KULLANIMINDAN VEYA YAZILIM'LA İLGİLİ DİĞER İŞLEMLERDEN DOĞAN VEYA BUNLARLA BAĞLANTILI HERHANGİ BİR İDDİA, HASAR VEYA DİĞER SORUMLULUKTAN, SÖZLEŞME DAVASI, HAKSIZ FİİL VEYA BAŞKA BİR SEBEPLE OLSUN, SORUMLU TUTULAMAZ.
